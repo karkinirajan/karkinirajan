@@ -1,6 +1,6 @@
 # Backend & AI Engineer
 
-I build **production AI systems, Python backends, and full-stack web products** — RAG pipelines, LLM agents, quantitative/scoring engines, and the interfaces around them. Top Rated on Upwork with a **100% Job Success Score**.
+I build **production AI systems, Python backends, and full-stack web products** — RAG pipelines, LLM agents, quantitative/scoring engines, and the interfaces around them.
 
 ## Reach out
 
